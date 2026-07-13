@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PDF Sentence Navigator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <div>
+      <h1>PDF Sentence Navigator</h1>
+      <p>Tab = next sentence · Shift+Tab = previous sentence</p>
+    </div>
+
+    <label class="file-button">
+      Choose PDF
+      <input id="fileInput" type="file" accept="application/pdf,.pdf" />
+    </label>
+  </header>
+
+  <main>
+    <div id="status" class="status">Choose a PDF file to begin.</div>
+    <div id="viewer" class="viewer" aria-live="polite"></div>
+  </main>
+
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>
